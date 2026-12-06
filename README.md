@@ -6,7 +6,7 @@ Estudio de audio en español para Windows y Android. Separa voces, detecta el te
 
 | Plataforma | Descarga | Instalación |
 |---|---|---|
-| Windows de 64 bits | [Instalador EXE 4.7.7](https://github.com/yandelima2020/BlackLima-Audio-Processor/releases/download/v4.7.7/BlackLima-Audio-4.7.7-Windows-Setup.exe) | Cierra BlackLima, abre el instalador y vuelve a entrar desde tu acceso directo. |
+| Windows de 64 bits | [Instalador EXE 4.7.8](https://github.com/yandelima2020/BlackLima-Audio-Processor/releases/download/v4.7.8/BlackLima-Audio-4.7.8-Windows-Setup.exe) | Cierra BlackLima, abre el instalador y vuelve a entrar desde tu acceso directo. |
 | Android | [Archivo APK 4.7.6](https://github.com/yandelima2020/BlackLima-Audio-Processor/releases/download/v4.7.6/BlackLima-Audio-4.7.6-Android.apk) | Abre la APK y elige **Actualizar** si ya tienes BlackLima. No desinstales la versión anterior; así conservas tus datos. |
 
 [Consultar la última versión estable y sus cambios](https://github.com/yandelima2020/BlackLima-Audio-Processor/releases/latest). También puedes buscar actualizaciones desde BlackLima.
@@ -21,7 +21,7 @@ La API se factura en la cuenta de cada usuario, aparte de ChatGPT. Copilot enví
 
 ## Audio con carátula
 
-En Windows, guarda la canción como MP3 con su portada incrustada. En la versión 4.7.7, el MP3 conserva el audio original, sin recodificarlo.
+En Windows puedes incrustar la carátula en MP3, FLAC, M4A, WAV y AIFF. Si Windows no muestra la imagen en WAV o AIFF, elige **Guardar copia FLAC con carátula**. La aplicación solo crea el FLAC cuando conserva las muestras de audio.
 
 ## Enlaces y vista previa
 
